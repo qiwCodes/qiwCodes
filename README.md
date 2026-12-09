@@ -3,7 +3,8 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 I’m passionate about AI and keep learning by building projects, experimenting with new ideas, and improving what I create.
+- 💻 I’m also interested in web and app development.
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
